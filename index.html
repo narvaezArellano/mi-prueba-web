@@ -3,17 +3,258 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Sitio en Vivo</title>
-  <style>
-    body { font-family: system-ui, sans-serif; display: grid; place-items: center; height: 100vh; margin: 0; background: #0f172a; color: #f8fafc; text-align: center; }
-    .card { background: #1e293b; padding: 2.5rem; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
-    h1 { color: #38bdf8; margin-bottom: 0.5rem; }
-  </style>
+  <title>Sebastián Felipe Narváez Arellano | Ingeniero de Sistemas</title>
+  <meta name="description" content="Portafolio profesional de Sebastián Felipe Narváez Arellano, Ingeniero de Sistemas especializado en soluciones informáticas, arquitectura escalable y optimización de sistemas.">
+  <meta property="og:title" content="Sebastián Felipe Narváez Arellano | Ingeniero de Sistemas">
+  <meta property="og:description" content="Soluciones informáticas, arquitectura de software y escalabilidad de sistemas empresariales.">
+  <meta property="og:url" content="https://sebastianfelipenarvaezarellano.engineer">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="card">
-    <h1>¡Funcionó! 🚀</h1>
-    <p>Esta página está alojada gratis en GitHub Pages y conectada a mi dominio en Name.com.</p>
-  </div>
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">SFNA<span class="accent">.engineer</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#perfil">Perfil</a>
+        <a href="#soluciones">Soluciones</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#contacto" class="btn-nav">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">INGENIERÍA DE SISTEMAS Y ARQUITECTURA</p>
+        <h1>Sebastián Felipe Narváez Arellano</h1>
+        <h2 class="dynamic-subtitle">
+          Especialista en <span id="typedText" class="accent"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-description">
+          Diseño, desarrollo y optimizo soluciones informáticas orientadas a la alta disponibilidad, el rendimiento y la escalabilidad operativa para entornos empresariales exigentes.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Ver casos de éxito</a>
+          <a href="#contacto" class="btn btn-outline">Iniciar conversación</a>
+        </div>
+
+        <div class="metrics-bar reveal">
+          <div class="metric-item">
+            <span class="metric-value" data-target="99.9">0</span><span class="metric-suffix">%</span>
+            <p class="metric-label">Disponibilidad en sistemas críticos</p>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value" data-target="40">0</span><span class="metric-suffix">%</span>
+            <p class="metric-label">Reducción promedio en tiempos de consulta</p>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value" data-target="100">0</span><span class="metric-suffix">%</span>
+            <p class="metric-label">Enfoque en arquitectura mantenible</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perfil y Pilares -->
+    <section id="perfil" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / ENFOQUE TÉCNICO</span>
+          <h2>Ingeniería orientada a resultados medibles</h2>
+          <p>
+            Más allá de escribir código, estructuro sistemas capaces de crecer sin comprometer la integridad de los datos ni la velocidad de respuesta.
+          </p>
+        </div>
+
+        <div id="soluciones" class="cards-grid">
+          <article class="card reveal">
+            <span class="card-index">01</span>
+            <h3>Arquitectura Escalable</h3>
+            <p>Diseño de aplicaciones modulares y servicios desacoplados preparados para soportar incrementos progresivos de usuarios y transacciones.</p>
+            <ul class="tech-list">
+              <li>Microservicios y APIs REST</li>
+              <li>Balanceo y tolerancia a fallos</li>
+              <li>Patrones de diseño empresarial</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-index">02</span>
+            <h3>Gestión y Optimización de Datos</h3>
+            <p>Modelado relacional, auditoría de integridad y afinamiento de consultas complejas para bases de datos con alto volumen operativo.</p>
+            <ul class="tech-list">
+              <li>SQL Server / T-SQL Avanzado</li>
+              <li>Indexación y planes de ejecución</li>
+              <li>Migración y respaldo automatizado</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-index">03</span>
+            <h3>Soluciones Informáticas a Medida</h3>
+            <p>Automatización de flujos internos, integración entre plataformas heredadas y desarrollo de herramientas corporativas de alto impacto.</p>
+            <ul class="tech-list">
+              <li>Integración de sistemas (ERP / CRM)</li>
+              <li>Automatización de reportes</li>
+              <li>Seguridad y control de accesos</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos con filtro dinámico -->
+    <section id="proyectos" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / PORTAFOLIO</span>
+          <h2>Proyectos y Soluciones Implementadas</h2>
+          <p>Selección de implementaciones enfocadas en eficiencia operativa, integridad de información y escalabilidad.</p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="arquitectura">Arquitectura</button>
+          <button class="filter-btn" data-filter="datos">Bases de Datos</button>
+          <button class="filter-btn" data-filter="automatizacion">Automatización</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="datos">
+            <div class="project-meta">
+              <span class="badge">Bases de Datos</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Motor de Auditoría y Validación de Registros</h3>
+            <p>Diseño de procedimientos almacenados y rutinas de verificación automatizada para garantizar consistencia referencial y trazabilidad documental en entornos de alta demanda.</p>
+            <div class="project-impact">
+              <strong>Impacto:</strong> Disminución del 65% en tiempos de auditoría manual y eliminación de inconsistencias en reportes críticos.
+            </div>
+            <div class="project-tags">
+              <span>SQL Server</span>
+              <span>T-SQL</span>
+              <span>Optimización</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="arquitectura">
+            <div class="project-meta">
+              <span class="badge">Arquitectura</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Plataforma Modular de Gestión Empresarial</h3>
+            <p>Reestructuración de un sistema monolítico hacia una arquitectura por capas con APIs desacopladas, facilitando despliegues independientes y escalamiento horizontal.</p>
+            <div class="project-impact">
+              <strong>Impacto:</strong> Capacidad para triplicar la concurrencia de usuarios sin degradación de latencia.
+            </div>
+            <div class="project-tags">
+              <span>Backend</span>
+              <span>REST API</span>
+              <span>Cloud Ready</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="automatizacion">
+            <div class="project-meta">
+              <span class="badge">Automatización</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Pipeline de Integración y Generación Documental</h3>
+            <p>Implementación de procesos automáticos para extracción, transformación y almacenamiento seguro de archivos binarios e informes corporativos.</p>
+            <div class="project-impact">
+              <strong>Impacto:</strong> Operación continua 24/7 con monitoreo centralizado de errores y alertas tempranas.
+            </div>
+            <div class="project-tags">
+              <span>Integración</span>
+              <span>ETL</span>
+              <span>Automatización</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 / TRAYECTORIA</span>
+          <h2>Experiencia Profesional</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2024 - Presente</div>
+            <div class="timeline-content">
+              <h3>Ingeniero de Sistemas y Soluciones Informáticas</h3>
+              <p class="timeline-org">Desarrollo y Administración de Sistemas Empresariales</p>
+              <ul>
+                <li>Diseño y mantenimiento de arquitecturas cliente-servidor respaldadas por bases de datos relacionales de alto volumen.</li>
+                <li>Optimización de consultas críticas, auditoría de integridad de datos y resolución de cuellos de botella en producción.</li>
+                <li>Implementación de estándares de escalabilidad, control de versiones y documentación técnica.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-date">2022 - 2024</div>
+            <div class="timeline-content">
+              <h3>Analista Desarrollador de Software</h3>
+              <p class="timeline-org">Proyectos de Transformación Digital</p>
+              <ul>
+                <li>Levantamiento de requerimientos técnicos y traducción de necesidades de negocio en soluciones escalables.</li>
+                <li>Integración de módulos internos, automatización de flujos de información y soporte evolutivo de aplicaciones.</li>
+                <li>Reducción de incidencias operativas mediante pruebas estructuradas y refactorización de código heredado.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section section-alt">
+      <div class="container contact-box reveal">
+        <span class="section-tag">04 / CONTACTO</span>
+        <h2>Construyamos soluciones escalables</h2>
+        <p>Disponible para proyectos de ingeniería de software, consultoría en optimización de sistemas y desarrollo de arquitecturas corporativas.</p>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyEmailBtn" data-email="contacto@sebastianfelipenarvaezarellano.engineer">
+            Copiar correo electrónico
+          </button>
+          <a href="https://github.com/narvaezArellano" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Perfil de GitHub
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            LinkedIn
+          </a>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="currentYear"></span> Sebastián Felipe Narváez Arellano. Todos los derechos reservados.</p>
+      <p class="footer-note">Ingeniería de Sistemas | Soluciones Informáticas y Escalabilidad</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
